@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Animator OS V8</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="desktop">
+
+  <!-- Icons -->
+  <div class="icon" ondblclick="startScene()">▶ Play</div>
+
+  <!-- Windows -->
+  <div class="window" id="paintWindow" style="left:100px;top:120px;">
+    <div class="titlebar">Paint</div>
+  </div>
+
+  <div class="window" id="notepadWindow" style="left:350px;top:150px;">
+    <div class="titlebar">Notepad</div>
+  </div>
+
+  <!-- Canvas -->
+  <canvas id="canvas"></canvas>
+
+  <!-- Cursor -->
+  <div id="cursor"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
